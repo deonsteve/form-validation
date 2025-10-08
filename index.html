@@ -1,0 +1,35 @@
+<DOCTYPE HTML>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<mata name="viewport" content="width=device-width,initial-scale=1.0">
+<title> sample form validation</title>
+<style>
+.error{
+color:red;
+}
+.valid{
+color:green;
+}
+</style>
+</head>
+<body>
+<form id="myform">
+<label for="email">email</label>
+<input type="email" id="email" name="email" required>
+ <span id="emailfeedback" class="error"></span>
+<br><br>
+<label for="password">password</label>
+<input type="text" id="password" name="password" required>
+ <span id="passwordfeedback" class="error"></span>
+<br><br>
+<label for="username">username</label>
+<input type="text" id="username" name="username" required>
+ <span id="usernamefeedback" class="error"></span>
+<br><br>
+<button type="submit">submit</button>
+</form>
+<script src="validation.js"></script>
+</body>
+</html>
+
